@@ -1,146 +1,133 @@
+
+# Project Title
 🍕 Pizza Hut Sales Performance Dashboard
 
-📊 Overview
-The Pizza Hut Sales Performance Dashboard is an interactive Power BI project built on a SQL-driven relational database containing 21,000+ individual pizza orders. The dashboard provides a 360° view of sales performance, covering revenue, order trends, product popularity, pricing efficiency, and time-based demand patterns.
 
-The project transforms raw transactional data into actionable business intelligence, enabling stakeholders to understand customer demand, optimize product mix, improve pricing strategy, and maximize revenue through data-backed decisions.
+## Overview
 
-💼 Business Problem
+ The Pizza Hut Sales Performance Dashboard is an interactive Power BI project built on a SQL-driven relational database containing 21,000+ individual pizza orders. The dashboard provides a 360° view of sales performance, covering revenue, order trends, product popularity, pricing efficiency, and time-based demand patterns.
 
+ The project transforms raw transactional data into actionable business intelligence, enabling stakeholders to understand customer demand, optimize product mix, improve pricing strategy, and maximize revenue through data-backed decisions.
+
+
+## 💼 Business Problem
 Pizza Hut’s sales data existed in raw transactional form, making it difficult for decision-makers to quickly identify:
 
-High- and low-performing pizza categories
+- High- and low-performing pizza categories
 
-Peak demand hours and customer ordering behavior
+- Peak demand hours and customer ordering behavior
 
-Revenue leakage due to suboptimal pricing
+- Revenue leakage due to suboptimal pricing
 
-Product concentration risks and dependency on top-selling items
+- Product concentration risks and dependency on top-selling items
 
-The absence of a unified analytical view limited revenue optimization and operational planning.
+- The absence of a unified analytical view limited revenue optimization and operational planning.
 
-🎯 Goal of the Dashboard
 
-To design a sales analytics and performance tracking solution that enables decision-makers to:
+## 🎯 Goal of the Dashboard
+ 
+- To design a sales analytics and performance tracking solution that enables decision-makers to:
 
-Monitor total orders, revenue, and category-wise contribution
+- Monitor total orders, revenue, and category-wise contribution
 
-Identify best-selling and underperforming pizza types
+- Identify best-selling and underperforming pizza types
 
-Understand demand patterns by time of day
+- Understand demand patterns by time of day
 
-Optimize pricing and product strategy for higher profitability
+- Optimize pricing and product strategy for higher profitability
+  
+## 💥 Business Impact 
+- Revealed a 15–20% revenue gap between top- and low-performing pizza categories, highlighting optimization opportunities
 
-💥 Business Impact
+- Identified that top 5 pizza types contribute ~40% of total sales, reducing blind spots in product dependency
 
-Revealed a 15–20% revenue gap between top- and low-performing pizza categories, highlighting optimization opportunities
+- Exposed peak demand window (6 PM – 9 PM) accounting for 45%+ of daily orders, supporting staffing and inventory planning
 
-Identified that top 5 pizza types contribute ~40% of total sales, reducing blind spots in product dependency
+- Enabled data-backed pricing evaluation by comparing high-priced pizzas with their actual revenue contribution
+  
+## 🧩 Data Model & Source
+**Data Source**: Pizza Hut Sales Dataset
 
-Exposed peak demand window (6 PM – 9 PM) accounting for 45%+ of daily orders, supporting staffing and inventory planning
+**Database Design**: Custom-built relational schema
 
-Enabled data-backed pricing evaluation by comparing high-priced pizzas with their actual revenue contribution
+**Tables**:
 
-🧩 Data Model & Source
+- orders
 
-Data Source: Pizza Hut Sales Dataset
+- order_details
 
-Database Design: Custom-built relational schema
+- pizzas
 
-Tables:
+- pizza_types
 
-orders
+**Model Type**: 4-table relational database with structured joins
 
-order_details
+**Key Metrics**:
 
-pizzas
+- Total Orders
 
-pizza_types
+- Total Revenue
 
-Model Type: 4-table relational database with structured joins
+- Revenue by Category
 
-Key Metrics:
+- Average Pizzas per Day
 
-Total Orders
+- Top & Bottom Performing Pizzas
+  
+## 📈 Dashboard Features
+**Category Performance Analysis**: Revenue and order contribution across Classic, Supreme, Veggie, and Chicken categories
 
-Total Revenue
+**Top Products Analysis**: Top 5 pizzas by revenue and order volume
 
-Revenue by Category
+**Pricing Efficiency**: Comparison of highest-priced pizzas against sales contribution
 
-Average Pizzas per Day
+**Time-Based Demand Analysis**: Hourly order distribution to identify peak sales windows
 
-Top & Bottom Performing Pizzas
+**Daily Sales Trends**: Average pizzas sold per day to understand baseline demand
 
-📈 Dashboard Features
+## 🎬 Walkthrough of Key Visuals
+**KPI Cards**: Total Orders, Total Revenue, Average Orders per Day
 
-Category Performance Analysis: Revenue and order contribution across Classic, Supreme, Veggie, and Chicken categories
+**Bar & Column Charts**: Category-wise revenue and top-selling pizzas
 
-Top Products Analysis: Top 5 pizzas by revenue and order volume
+**Line Charts**: Hourly demand trends showing peak sales between 18:00–21:00 hrs
 
-Pricing Efficiency: Comparison of highest-priced pizzas against sales contribution
+**Ranking Tables**: Top 3 revenue-generating pizzas per category
 
-Time-Based Demand Analysis: Hourly order distribution to identify peak sales windows
+**Comparative Visuals**: High-priced pizzas vs actual revenue impact
 
-Daily Sales Trends: Average pizzas sold per day to understand baseline demand
+## 🔍 Key Insights
+**Revenue Concentration**: Top 5 pizzas drive nearly 40% of total sales
 
-🎬 Walkthrough of Key Visuals
+**Peak Ordering Time**: Evening hours (6–9 PM) dominate demand
 
-KPI Cards: Total Orders, Total Revenue, Average Orders per Day
+**Category Leaders**: Classic and Supreme pizzas contribute the highest revenue share
 
-Bar & Column Charts: Category-wise revenue and top-selling pizzas
+**Pricing Insight**: High price does not always translate to high revenue — volume plays a critical role
 
-Line Charts: Hourly demand trends showing peak sales between 18:00–21:00 hrs
+**Customer Demand**: Stable daily order averages indicate predictable baseline consumption
 
-Ranking Tables: Top 3 revenue-generating pizzas per category
+## 💡 Recommendations
+- **Optimize Product Mix**: Promote mid-performing pizzas to reduce dependency on top 5 items
 
-Comparative Visuals: High-priced pizzas vs actual revenue impact
+- **Pricing Strategy**: Re-evaluate high-priced pizzas with low revenue contribution
 
-🔍 Key Insights
+- **Operational Planning**: Align staffing and inventory for peak evening demand
 
-Revenue Concentration: Top 5 pizzas drive nearly 40% of total sales
+- **Category Focus**: Continue leveraging Classic and Supreme categories while improving others
 
-Peak Ordering Time: Evening hours (6–9 PM) dominate demand
+- **Upsell Opportunities**: Bundle high-volume pizzas with premium add-ons
+  
+## 🛠️ Tools & Technologies
 
-Category Leaders: Classic and Supreme pizzas contribute the highest revenue share
 
-Pricing Insight: High price does not always translate to high revenue — volume plays a critical role
+**SQL**: Database design, joins, aggregations, subqueries, KPI calculations
 
-Customer Demand: Stable daily order averages indicate predictable baseline consumption
+**Power BI**: Interactive dashboards, KPI tracking, trend analysis
 
-💡 Recommendations
+**Excel**: Data preprocessing, validation, pivot analysis
 
-Optimize Product Mix: Promote mid-performing pizzas to reduce dependency on top 5 items
+**Analytical Skills**: Sales analytics, demand forecasting, business insight generation, data storytelling
 
-Pricing Strategy: Re-evaluate high-priced pizzas with low revenue contribution
-
-Operational Planning: Align staffing and inventory for peak evening demand
-
-Category Focus: Continue leveraging Classic and Supreme categories while improving others
-
-Upsell Opportunities: Bundle high-volume pizzas with premium add-ons
-
-🛠️ Tools & Technologies
-
-SQL: Database design, joins, aggregations, subqueries, KPI calculations
-
-Power BI: Interactive dashboards, KPI tracking, trend analysis
-
-Excel: Data preprocessing, validation, pivot analysis
-
-Analytical Skills: Sales analytics, demand forecasting, business insight generation, data storytelling
-
-📁 Deliverables
-
-Relational Database Schema
-
-SQL Query Library
-
-Interactive Power BI Dashboard
-
-Sales Insights & Recommendation Report
-
-Project Explanation Summary
-
-🚀 Outcome
-
-A scalable, decision-ready sales analytics dashboard that converts transactional pizza sales data into clear business insights, enabling revenue optimization, demand forecasting, and strategic product planning.
+## 🚀 Outcome
+ **A scalable, decision-ready sales analytics dashboard that converts transactional pizza sales data into clear business insights, enabling revenue optimization, demand forecasting, and strategic product planning.**
